@@ -42,7 +42,7 @@ The pipeline follows a highly modular design to separate concerns and ensure mai
 <details>
 <summary><b>1. Entry Point: <code>__main__.py</code> & <code>RAG_pipeline.py</code></b></summary>
 
-* **`student.py`**: Acts as the minimalist Command-Line Interface (CLI). It uses the `fire` library to automatically expose the methods of `RAGPipeline` as terminal commands.
+* **`__main__.py`**: Acts as the minimalist Command-Line Interface (CLI). It uses the `fire` library to automatically expose the methods of `RAGPipeline` as terminal commands.
 * **`RAG_pipeline.py`**: The central orchestrator.
   * `index(max_chunk_size)`: Coordinates the reading of `data/raw` and saves the processed index to `data/processed/`.
   * `search(query, k)`: Retrieves top `k` sources using the `Retriever` and dumps the JSON representation.
