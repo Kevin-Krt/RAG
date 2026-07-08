@@ -40,7 +40,7 @@ The pipeline follows a highly modular design to separate concerns and ensure mai
 ## Component Deep Dive
 
 <details>
-<summary><b>1. Entry Point: <code>student.py</code> & <code>RAG_pipeline.py</code></b></summary>
+<summary><b>1. Entry Point: <code>__main__.py</code> & <code>RAG_pipeline.py</code></b></summary>
 
 * **`student.py`**: Acts as the minimalist Command-Line Interface (CLI). It uses the `fire` library to automatically expose the methods of `RAGPipeline` as terminal commands.
 * **`RAG_pipeline.py`**: The central orchestrator.
